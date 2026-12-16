@@ -4,212 +4,203 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#073b82">
 <title>MAZAR X | مزار ایکس</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#f2f6fc;color:#17243b}
-header{background:linear-gradient(135deg,#061b49,#0879d9);color:white;padding:25px 18px 30px;border-radius:0 0 25px 25px}
-.top{display:flex;justify-content:space-between;align-items:center}
+body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#f2f6fc;color:#17243a}
+header{background:linear-gradient(135deg,#061b43,#0757b5,#1688df);color:white;padding:22px 18px 36px;border-radius:0 0 28px 28px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px}
 .logo{font-size:27px;font-weight:bold;letter-spacing:1px}
-.tag{font-size:12px;color:#d5eaff;margin-top:7px}
-.user{background:#ffffff22;padding:10px;border-radius:50%;font-size:20px}
-nav{display:flex;gap:9px;overflow:auto;margin-top:22px}
-nav button{border:1px solid #ffffff55;background:#ffffff18;color:white;border-radius:12px;padding:11px 15px;white-space:nowrap;font-size:13px}
-nav button.active{background:white;color:#075bb2}
-main{max-width:850px;margin:auto;padding:18px}
-.welcome{margin:8px 0 20px}
-h2{font-size:19px;margin:0 0 8px}
-.sub{font-size:13px;color:#718096;line-height:1.8}
-.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:18px 0 25px}
-.service{background:white;border-radius:17px;padding:17px 13px;box-shadow:0 4px 16px #102d5010;border:1px solid #e8eef7}
-.service .emoji{font-size:27px}
-.service h3{font-size:14px;margin:10px 0 5px}
-.service p{font-size:11px;color:#8290a3;margin:0;line-height:1.7}
-.panel{background:white;border-radius:18px;padding:17px;margin:15px 0;box-shadow:0 4px 18px #102d5010}
-.search{width:100%;padding:14px;border:1px solid #dce5f0;border-radius:12px;font-size:14px;outline:none}
-.categories{display:flex;gap:8px;overflow:auto;margin:14px 0}
-.categories button{border:0;background:#edf4fc;color:#35628e;border-radius:20px;padding:9px 13px;white-space:nowrap}
-.categories button.active{background:#0879d9;color:white}
-.products{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.product{border:1px solid #e9eef5;border-radius:14px;overflow:hidden;background:#fff}
-.product img{width:100%;height:115px;object-fit:cover;background:#eaf2fb}
-.product-info{padding:10px}
-.product-info h3{font-size:13px;margin:0 0 8px}
-.price{color:#0879d9;font-weight:bold;font-size:14px}
-.seller{font-size:11px;color:#8794a6;margin-top:7px}
-.field{width:100%;padding:12px;border:1px solid #dce5f0;border-radius:10px;margin:7px 0;font-size:13px;background:white}
-.primary{width:100%;border:0;background:linear-gradient(90deg,#0864bd,#0789e8);color:white;padding:13px;border-radius:11px;font-size:14px;font-weight:bold;margin-top:8px}
-.section{display:none}
-.section.active{display:block}
-.notice{background:#eaf4ff;color:#245c91;padding:13px;border-radius:12px;font-size:12px;line-height:1.8}
-footer{text-align:center;color:#9aa8b8;font-size:11px;padding:25px}
-@media(min-width:650px){.products{grid-template-columns:repeat(3,1fr)}}
+.logo span{color:#8ed8ff}
+.menu{background:#ffffff20;border:1px solid #ffffff50;color:white;border-radius:12px;padding:10px 14px;font-family:inherit}
+.hero{padding:36px 2px 10px}
+.hero h1{font-size:27px;line-height:1.7;margin:0 0 8px}
+.hero p{color:#d8eaff;line-height:2;font-size:14px}
+.search{display:flex;background:white;padding:6px;border-radius:14px;margin-top:20px}
+.search input{border:0;outline:0;flex:1;padding:12px;font-size:14px;min-width:0;font-family:inherit}
+.search button{border:0;background:#0875d1;color:white;padding:0 18px;border-radius:10px;font-family:inherit}
+main{max-width:1000px;margin:auto;padding:20px 14px}
+.welcome{background:white;padding:18px;border-radius:18px;box-shadow:0 5px 20px #18365b0c;line-height:2;border-right:4px solid #0875d1}
+.section-title{display:flex;justify-content:space-between;align-items:center;margin:25px 0 14px}
+.section-title h2{font-size:19px;margin:0}
+.section-title small{color:#1680d4}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.service{background:white;border-radius:17px;overflow:hidden;box-shadow:0 5px 18px #18365b12;cursor:pointer;border:1px solid #edf1f7;transition:.2s}
+.service:active{transform:scale(.98)}
+.service img{width:100%;height:115px;object-fit:cover;display:block;background:#dce8f7}
+.service div{padding:11px}
+.service h3{margin:0 0 6px;font-size:15px}
+.service p{margin:0;color:#718096;font-size:11px;line-height:1.8}
+.panel{background:white;border-radius:18px;padding:17px;margin-top:18px;box-shadow:0 5px 20px #18365b0c}
+.panel h2{font-size:19px;margin:0 0 13px}
+.field{width:100%;padding:12px;border:1px solid #dce4ef;border-radius:11px;margin:6px 0 10px;font-size:14px;font-family:inherit}
+.action{background:#0875d1;color:white;border:0;padding:12px 18px;border-radius:11px;font-family:inherit;font-size:14px;cursor:pointer}
+.product{background:#f7faff;border:1px solid #e6edf6;border-radius:12px;padding:12px;margin:9px 0;line-height:1.9}
+.product strong{color:#0756b9}
+.hidden{display:none}
+footer{text-align:center;padding:25px 10px;color:#738198;font-size:12px;line-height:2}
+footer b{color:#0756b9}
+@media(min-width:650px){
+.hero h1{font-size:36px}
+.service img{height:170px}
+.grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
 </style>
 </head>
 <body>
 <header>
- <div class="top">
-  <div>
-   <div class="logo">MAZAR X</div>
-   <div class="tag">یک جهان فرصت، در یک پلتفرم</div>
-  </div>
-  <div class="user">👤</div>
- </div>
- <nav>
-  <button class="active" onclick="showSection('home',this)">خانه</button>
-  <button onclick="showSection('market',this)">بازار آنلاین</button>
-  <button onclick="showSection('social',this)">شبکه اجتماعی</button>
-  <button onclick="showSection('transport',this)">حمل‌ونقل</button>
- </nav>
+<div class="top">
+<div class="logo">MAZAR <span>X</span></div>
+<button class="menu" onclick="showHome()">صفحه اصلی</button>
+</div>
+<div class="hero">
+<h1>دنیای تازه‌ای از ارتباط و تجارت</h1>
+<p>مزار ایکس؛ بستری برای خرید، فروش، ارتباط، خدمات و فرصت‌های تازه.</p>
+<div class="search">
+<input id="searchInput" placeholder="دنبال چه چیزی می‌گردید؟">
+<button onclick="searchProducts()">جستجو</button>
+</div>
+</div>
 </header>
 <main>
-<section id="home" class="section active">
- <div class="welcome">
-  <h2>به مزار ایکس خوش آمدید 🌍</h2>
-  <div class="sub">خرید، فروش، ارتباط و خدمات؛ همه در یک‌جا.</div>
- </div>
- <div class="cards">
-  <div class="service" onclick="showSection('market')">
-   <div class="emoji">🛍️</div><h3>بازار آنلاین</h3>
-   <p>خرید و فروش کالاهای مختلف</p>
-  </div>
-  <div class="service" onclick="showSection('social')">
-   <div class="emoji">🌐</div><h3>شبکه اجتماعی</h3>
-   <p>ارتباط و اشتراک‌گذاری محتوا</p>
-  </div>
-  <div class="service" onclick="showSection('transport')">
-   <div class="emoji">🚕</div><h3>حمل‌ونقل</h3>
-   <p>خدمات رفت‌وآمد و ترانسپورت</p>
-  </div>
-  <div class="service" onclick="showSection('agriculture')">
-   <div class="emoji">🌾</div><h3>زراعت و دامداری</h3>
-   <p>محصولات زراعتی و لبنیات و دام</p>
-  </div>
- </div>
- <div class="notice">MAZAR X در حال توسعه است. خدمات به‌تدریج فعال خواهند شد.</div>
+<div class="welcome">
+<strong>به MAZAR X خوش آمدید</strong><br>
+یکجا برای تجارت، خدمات و ارتباطات؛ از افغانستان تا سراسر جهان.
+</div>
+<div class="section-title">
+<h2>خدمات مزار ایکس</h2>
+<small>نسخه نمایشی</small>
+</div>
+<div class="grid">
+<div class="service" onclick="showSection('market')">
+<img src="https://images.unsplash.com/photo-1472851294608-062f824d29cc?w=600" alt="بازار آنلاین">
+<div><h3>بازار آنلاین</h3><p>خرید و فروش کالا و محصولات</p></div>
+</div>
+<div class="service" onclick="showSection('agri')">
+<img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600" alt="زراعت">
+<div><h3>زراعت و دامداری</h3><p>محصولات زراعتی و حیوانی</p></div>
+</div>
+<div class="service" onclick="showSection('social')">
+<img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=600" alt="ارتباطات">
+<div><h3>شبکه اجتماعی</h3><p>ارتباط و اشتراک‌گذاری محتوا</p></div>
+</div>
+<div class="service" onclick="showSection('transport')">
+<img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=600" alt="ترانسپورت">
+<div><h3>ترانسپورت</h3><p>خدمات رفت‌وآمد و حمل‌ونقل</p></div>
+</div>
+<div class="service">
+<img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=600" alt="کتابخانه">
+<div><h3>کتابخانه دیجیتال</h3><p>کتاب‌ها و منابع آموزشی</p></div>
+</div>
+<div class="service">
+<img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600" alt="پرداخت">
+<div><h3>پرداخت‌ها</h3><p>خدمات پرداخت و مالی</p></div>
+</div>
+<div class="service">
+<img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=600" alt="کیف پول">
+<div><h3>کیف پول دیجیتال</h3><p>مدیریت پرداخت‌ها و ارزها</p></div>
+</div>
+<div class="service">
+<img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=600" alt="بازی">
+<div><h3>بازی‌ها</h3><p>سرگرمی و بازی‌های دیجیتال</p></div>
+</div>
+<div class="service">
+<img src="https://images.unsplash.com/photo-1584515933487-779824d29309?w=600" alt="کمک اضطراری">
+<div><h3>کمک اضطراری</h3><p>دسترسی به خدمات ضروری</p></div>
+</div>
+<div class="service">
+<img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600" alt="غذا">
+<div><h3>خدمات غذایی</h3><p>غذا و محصولات خوراکی</p></div>
+</div>
+</div>
+<section id="market" class="panel hidden">
+<h2>بازار آنلاین</h2>
+<p>محصولات ثبت‌شده را ببینید یا کالای خود را معرفی کنید.</p>
+<input id="productName" class="field" placeholder="نام محصول">
+<input id="productPrice" class="field" placeholder="قیمت و واحد پول">
+<textarea id="productDesc" class="field" placeholder="توضیحات محصول"></textarea>
+<button class="action" onclick="addProduct()">ثبت محصول</button>
+<div id="productList"></div>
 </section>
-
-<section id="market" class="section">
- <h2>🛍️ بازار آنلاین</h2>
- <p class="sub">کالای موردنظر خود را جستجو کنید یا کالای تازه ثبت کنید.</p>
- <div class="panel">
-  <input class="search" id="search" placeholder="🔍 جستجوی کالا..." oninput="renderProducts()">
-  <div class="categories">
-   <button class="active" onclick="setCategory('همه',this)">همه</button>
-   <button onclick="setCategory('موبایل',this)">موبایل</button>
-   <button onclick="setCategory('لباس',this)">لباس</button>
-   <button onclick="setCategory('خانه',this)">خانه</button>
-   <button onclick="setCategory('وسایط',this)">وسایط</button>
-   <button onclick="setCategory('زراعت',this)">زراعت</button>
-  </div>
-  <div class="products" id="products"></div>
-  <p class="sub" id="empty" style="display:none;text-align:center">کالایی پیدا نشد.</p>
- </div>
- <div class="panel">
-  <h2>➕ ثبت کالای جدید</h2>
-  <input class="field" id="pname" placeholder="نام کالا">
-  <input class="field" id="pprice" type="number" placeholder="قیمت کالا">
-  <select class="field" id="pcat">
-   <option value="موبایل">موبایل</option>
-   <option value="لباس">لباس</option>
-   <option value="خانه">خانه</option>
-   <option value="وسایط">وسایط</option>
-   <option value="زراعت">زراعت</option>
-   <option value="سایر">سایر</option>
-  </select>
-  <input class="field" id="pimage" placeholder="لینک عکس کالا (اختیاری)">
-  <input class="field" id="pseller" placeholder="نام فروشنده (اختیاری)">
-  <button class="primary" onclick="addProduct()">ثبت کالا</button>
- </div>
+<section id="agri" class="panel hidden">
+<h2>زراعت و دامداری</h2>
+<p>خرید و فروش محصولات زراعتی و دامی</p>
+<div class="grid">
+<div class="product">🥛 شیر و لبنیات</div>
+<div class="product">🧀 پنیر و ماست</div>
+<div class="product">🧈 مسکه و روغن زرد</div>
+<div class="product">🐑 گوسفند و بز</div>
+<div class="product">🐄 گاو و مواشی</div>
+<div class="product">🐔 مرغ و تخم‌مرغ</div>
+<div class="product">🌾 محصولات زراعتی</div>
+<div class="product">🌱 خوراک دام و علوفه</div>
+</div>
 </section>
-
-<section id="agriculture" class="section">
- <h2>🌾 زراعت و دامداری</h2>
- <p class="sub">بازار ویژه محصولات کشاورزی، دامی و لبنیات.</p>
- <div class="cards">
-  <div class="service"><div class="emoji">🥛</div><h3>شیر</h3><p>شیر تازه و محصولات لبنی</p></div>
-  <div class="service"><div class="emoji">🧀</div><h3>پنیر</h3><p>پنیر محلی و صنعتی</p></div>
-  <div class="service"><div class="emoji">🥣</div><h3>ماست</h3><p>ماست تازه و محلی</p></div>
-  <div class="service"><div class="emoji">🧈</div><h3>مسکه و روغن زرد</h3><p>محصولات لبنی سنتی</p></div>
-  <div class="service"><div class="emoji">🐑</div><h3>گوسفند و بز</h3><p>خرید و فروش دام</p></div>
-  <div class="service"><div class="emoji">🐄</div><h3>گاو</h3><p>خرید و فروش گاو</p></div>
-  <div class="service"><div class="emoji">🐔</div><h3>مرغ و تخم‌مرغ</h3><p>محصولات طیور</p></div>
-  <div class="service"><div class="emoji">🌿</div><h3>خوراک دام و علوفه</h3><p>مواد غذایی دام و حیوانات</p></div>
-  <div class="service"><div class="emoji">🌱</div><h3>محصولات زراعتی</h3><p>غلات، میوه و سبزیجات</p></div>
- </div>
- <div class="notice">این بخش فعلاً نمایشی است؛ ثبت و خریدوفروش واقعی در مرحله بعد فعال می‌شود.</div>
+<section id="social" class="panel hidden">
+<h2>شبکه اجتماعی</h2>
+<p>در این بخش کاربران در آینده می‌توانند نوشته‌ها، عکس‌ها و ویدیوهای خود را منتشر کنند و با دیگران ارتباط داشته باشند.</p>
 </section>
-
-<section id="social" class="section">
- <div class="panel">
-  <h2>🌐 شبکه اجتماعی</h2>
-  <p class="sub">فضایی برای ارتباط، انتشار عکس و ویدیو و آشنایی با دیگران.</p>
-  <div class="notice">این بخش فعلاً نمایشی است و برای فعال‌شدن به سیستم حساب کاربری و سرور نیاز دارد.</div>
- </div>
-</section>
-
-<section id="transport" class="section">
- <div class="panel">
-  <h2>🚕 حمل‌ونقل</h2>
-  <p class="sub">خدمات تاکسی و ترانسپورت در مسیر توسعه MAZAR X.</p>
-  <div class="notice">برای سفارش واقعی موتر، موقعیت‌یابی، راننده و سیستم مدیریت سفر باید بعداً راه‌اندازی شوند.</div>
- </div>
+<section id="transport" class="panel hidden">
+<h2>ترانسپورت</h2>
+<p>در این بخش خدمات تاکسی و حمل‌ونقل در نسخه‌های بعدی فعال خواهد شد.</p>
 </section>
 </main>
-<footer>MAZAR X © 2026 | آینده از اینجا آغاز می‌شود</footer>
+<footer>
+<b>MAZAR X</b><br>
+از مزار شریف تا جهان؛ یک دنیای متصل.<br>
+نسخه نمایشی وب‌سایت
+</footer>
 <script>
-let products=JSON.parse(localStorage.getItem('mazarProducts')||'[]');
-let category='همه';
-function showSection(id,btn){
- document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
- document.getElementById(id).classList.add('active');
- document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));
- if(btn)btn.classList.add('active');
- else{
-  let map={home:'خانه',market:'بازار آنلاین',social:'شبکه اجتماعی',transport:'حمل‌ونقل'};
-  document.querySelectorAll('nav button').forEach(b=>{if(b.textContent.trim()===map[id])b.classList.add('active')});
- }
- window.scrollTo(0,0);
+function showSection(id){
+document.querySelectorAll('main .panel').forEach(x=>x.classList.add('hidden'));
+document.getElementById(id).classList.remove('hidden');
+document.getElementById(id).scrollIntoView({behavior:'smooth'});
 }
-function setCategory(value,btn){
- category=value;
- document.querySelectorAll('.categories button').forEach(b=>b.classList.remove('active'));
- btn.classList.add('active');
- renderProducts();
+function showHome(){
+document.querySelectorAll('main .panel').forEach(x=>x.classList.add('hidden'));
+window.scrollTo({top:0,behavior:'smooth'});
 }
-function renderProducts(){
- let q=document.getElementById('search').value.trim().toLowerCase();
- let list=products.filter(p=>(category==='همه'||p.category===category)&&p.name.toLowerCase().includes(q));
- document.getElementById('products').innerHTML=list.map(p=>`
- <div class="product">
- <img src="${safeUrl(p.image)}" onerror="this.style.display='none'" alt="">
- <div class="product-info">
- <h3>${escapeText(p.name)}</h3>
- <div class="price">${escapeText(p.price)} افغانی</div>
- <div class="seller">${escapeText(p.seller||'فروشنده')}</div>
- </div></div>`).join('');
- document.getElementById('empty').style.display=list.length?'none':'block';
+function getProducts(){
+return JSON.parse(localStorage.getItem('mazarProducts')||'[]');
+}
+function renderProducts(items){
+let list=document.getElementById('productList');
+list.innerHTML='';
+items.forEach(p=>{
+let div=document.createElement('div');
+div.className='product';
+let name=document.createElement('strong');
+name.textContent=p.name;
+let price=document.createElement('div');
+price.textContent='قیمت: '+p.price;
+let desc=document.createElement('div');
+desc.textContent=p.desc;
+div.append(name,price,desc);
+list.appendChild(div);
+});
 }
 function addProduct(){
- let name=document.getElementById('pname').value.trim();
- let price=document.getElementById('pprice').value.trim();
- if(!name||!price){alert('لطفاً نام و قیمت کالا را وارد کنید.');return;}
- products.unshift({name:name,price:price,category:document.getElementById('pcat').value,image:document.getElementById('pimage').value.trim(),seller:document.getElementById('pseller').value.trim()});
- localStorage.setItem('mazarProducts',JSON.stringify(products));
- ['pname','pprice','pimage','pseller'].forEach(id=>document.getElementById(id).value='');
- category='همه';
- document.querySelectorAll('.categories button').forEach((b,i)=>b.classList.toggle('active',i===0));
- renderProducts();
- alert('کالا با موفقیت ثبت شد.');
+let name=document.getElementById('productName').value.trim();
+let price=document.getElementById('productPrice').value.trim();
+let desc=document.getElementById('productDesc').value.trim();
+if(!name||!price){alert('نام محصول و قیمت را وارد کنید');return;}
+let items=getProducts();
+items.unshift({name,price,desc});
+localStorage.setItem('mazarProducts',JSON.stringify(items));
+renderProducts(items);
+document.getElementById('productName').value='';
+document.getElementById('productPrice').value='';
+document.getElementById('productDesc').value='';
+alert('محصول در این دستگاه ثبت شد');
 }
-function escapeText(value){
- return String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function searchProducts(){
+let q=document.getElementById('searchInput').value.trim().toLowerCase();
+showSection('market');
+let items=getProducts().filter(p=>(p.name+' '+p.desc).toLowerCase().includes(q));
+renderProducts(items);
 }
-function safeUrl(value){
- let url=String(value||'').trim();
- return /^https:\/\/[^\s"'<>]+$/i.test(url)?escapeText(url):'';
-}
-renderProducts();
+renderProducts(getProducts());
 </script>
 </body>
 </html>
