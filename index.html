@@ -3,204 +3,192 @@
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#073b82">
-<title>MAZAR X | مزار ایکس</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MAZAR X</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#f2f6fc;color:#17243a}
-header{background:linear-gradient(135deg,#061b43,#0757b5,#1688df);color:white;padding:22px 18px 36px;border-radius:0 0 28px 28px}
-.top{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.logo{font-size:27px;font-weight:bold;letter-spacing:1px}
-.logo span{color:#8ed8ff}
-.menu{background:#ffffff20;border:1px solid #ffffff50;color:white;border-radius:12px;padding:10px 14px;font-family:inherit}
-.hero{padding:36px 2px 10px}
-.hero h1{font-size:27px;line-height:1.7;margin:0 0 8px}
-.hero p{color:#d8eaff;line-height:2;font-size:14px}
-.search{display:flex;background:white;padding:6px;border-radius:14px;margin-top:20px}
-.search input{border:0;outline:0;flex:1;padding:12px;font-size:14px;min-width:0;font-family:inherit}
-.search button{border:0;background:#0875d1;color:white;padding:0 18px;border-radius:10px;font-family:inherit}
-main{max-width:1000px;margin:auto;padding:20px 14px}
-.welcome{background:white;padding:18px;border-radius:18px;box-shadow:0 5px 20px #18365b0c;line-height:2;border-right:4px solid #0875d1}
-.section-title{display:flex;justify-content:space-between;align-items:center;margin:25px 0 14px}
-.section-title h2{font-size:19px;margin:0}
-.section-title small{color:#1680d4}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
-.service{background:white;border-radius:17px;overflow:hidden;box-shadow:0 5px 18px #18365b12;cursor:pointer;border:1px solid #edf1f7;transition:.2s}
-.service:active{transform:scale(.98)}
-.service img{width:100%;height:115px;object-fit:cover;display:block;background:#dce8f7}
-.service div{padding:11px}
-.service h3{margin:0 0 6px;font-size:15px}
-.service p{margin:0;color:#718096;font-size:11px;line-height:1.8}
-.panel{background:white;border-radius:18px;padding:17px;margin-top:18px;box-shadow:0 5px 20px #18365b0c}
-.panel h2{font-size:19px;margin:0 0 13px}
-.field{width:100%;padding:12px;border:1px solid #dce4ef;border-radius:11px;margin:6px 0 10px;font-size:14px;font-family:inherit}
-.action{background:#0875d1;color:white;border:0;padding:12px 18px;border-radius:11px;font-family:inherit;font-size:14px;cursor:pointer}
-.product{background:#f7faff;border:1px solid #e6edf6;border-radius:12px;padding:12px;margin:9px 0;line-height:1.9}
-.product strong{color:#0756b9}
-.hidden{display:none}
-footer{text-align:center;padding:25px 10px;color:#738198;font-size:12px;line-height:2}
-footer b{color:#0756b9}
-@media(min-width:650px){
-.hero h1{font-size:36px}
-.service img{height:170px}
-.grid{grid-template-columns:repeat(3,minmax(0,1fr))}
-}
+body{margin:0;background:#f1f5fa;color:#18304e;font-family:Tahoma,Arial}
+header{background:linear-gradient(120deg,#10264c,#176bc0);color:white;text-align:center;padding:25px}
+.logo{font-size:32px;font-weight:bold}
+nav{display:flex;gap:7px;justify-content:center;flex-wrap:wrap;background:white;padding:12px;position:sticky;top:0}
+button{border:0;border-radius:9px;padding:12px;cursor:pointer}
+nav button{background:#eaf1fb;color:#174477;font-weight:bold}
+nav button.active,.primary{background:#1456a0;color:white}
+main{max-width:900px;margin:auto;padding:15px}
+section{margin-bottom:20px}
+.hidden{display:none!important}
+.hero,.panel,.account-box,form{background:white;padding:18px;border-radius:14px;margin:12px 0;box-shadow:0 3px 12px #dfe6f0}
+.hero{background:linear-gradient(120deg,#12366c,#1976d2);color:white}
+input,select{display:block;width:100%;padding:13px;margin:9px 0 15px;border:1px solid #d5deeb;border-radius:9px;font-size:15px}
+label{font-size:13px;font-weight:bold}
+h2,h3{color:#1456a0}
+.hero h2{color:white}
+.menu{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;margin:15px 0}
+.menu button{background:#eaf1fb;color:#174477;font-weight:bold}
+.notice{background:#fff5d9;padding:13px;border-radius:10px;font-size:12px;line-height:2}
+.products{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.product{background:white;padding:15px;border-radius:12px}
+.small{font-size:12px;color:#718096}
+footer{text-align:center;padding:25px;color:#718096;font-size:12px}
+@media(min-width:650px){.products{grid-template-columns:repeat(3,1fr)}}
 </style>
 </head>
 <body>
+
 <header>
-<div class="top">
-<div class="logo">MAZAR <span>X</span></div>
-<button class="menu" onclick="showHome()">صفحه اصلی</button>
-</div>
-<div class="hero">
-<h1>دنیای تازه‌ای از ارتباط و تجارت</h1>
-<p>مزار ایکس؛ بستری برای خرید، فروش، ارتباط، خدمات و فرصت‌های تازه.</p>
-<div class="search">
-<input id="searchInput" placeholder="دنبال چه چیزی می‌گردید؟">
-<button onclick="searchProducts()">جستجو</button>
-</div>
-</div>
+<div class="logo">MAZAR X</div>
+<p>یک جهان، یک حساب، فرصت‌های بی‌پایان</p>
 </header>
+
+<nav>
+<button class="active" onclick="show('market',this)">بازار آنلاین</button>
+<button onclick="show('agriculture',this)">زراعت و دامداری</button>
+<button onclick="show('social',this)">شبکه اجتماعی</button>
+<button onclick="show('transport',this)">حمل‌ونقل</button>
+<button onclick="show('account',this)">حساب کاربری</button>
+</nav>
+
 <main>
-<div class="welcome">
-<strong>به MAZAR X خوش آمدید</strong><br>
-یکجا برای تجارت، خدمات و ارتباطات؛ از افغانستان تا سراسر جهان.
+
+<section id="market">
+<div class="hero">
+<h2>به بازار آنلاین مزار ایکس خوش آمدید</h2>
+<p>خرید و فروش آسان و سریع</p>
 </div>
-<div class="section-title">
-<h2>خدمات مزار ایکس</h2>
-<small>نسخه نمایشی</small>
-</div>
-<div class="grid">
-<div class="service" onclick="showSection('market')">
-<img src="https://images.unsplash.com/photo-1472851294608-062f824d29cc?w=600" alt="بازار آنلاین">
-<div><h3>بازار آنلاین</h3><p>خرید و فروش کالا و محصولات</p></div>
-</div>
-<div class="service" onclick="showSection('agri')">
-<img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600" alt="زراعت">
-<div><h3>زراعت و دامداری</h3><p>محصولات زراعتی و حیوانی</p></div>
-</div>
-<div class="service" onclick="showSection('social')">
-<img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=600" alt="ارتباطات">
-<div><h3>شبکه اجتماعی</h3><p>ارتباط و اشتراک‌گذاری محتوا</p></div>
-</div>
-<div class="service" onclick="showSection('transport')">
-<img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=600" alt="ترانسپورت">
-<div><h3>ترانسپورت</h3><p>خدمات رفت‌وآمد و حمل‌ونقل</p></div>
-</div>
-<div class="service">
-<img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=600" alt="کتابخانه">
-<div><h3>کتابخانه دیجیتال</h3><p>کتاب‌ها و منابع آموزشی</p></div>
-</div>
-<div class="service">
-<img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600" alt="پرداخت">
-<div><h3>پرداخت‌ها</h3><p>خدمات پرداخت و مالی</p></div>
-</div>
-<div class="service">
-<img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=600" alt="کیف پول">
-<div><h3>کیف پول دیجیتال</h3><p>مدیریت پرداخت‌ها و ارزها</p></div>
-</div>
-<div class="service">
-<img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=600" alt="بازی">
-<div><h3>بازی‌ها</h3><p>سرگرمی و بازی‌های دیجیتال</p></div>
-</div>
-<div class="service">
-<img src="https://images.unsplash.com/photo-1584515933487-779824d29309?w=600" alt="کمک اضطراری">
-<div><h3>کمک اضطراری</h3><p>دسترسی به خدمات ضروری</p></div>
-</div>
-<div class="service">
-<img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600" alt="غذا">
-<div><h3>خدمات غذایی</h3><p>غذا و محصولات خوراکی</p></div>
+<div class="panel">
+<h3>جست‌وجوی محصولات</h3>
+<input placeholder="نام محصول را بنویسید">
+<div class="products">
+<div class="product">📱<p>موبایل</p></div>
+<div class="product">👕<p>لباس</p></div>
+<div class="product">🪑<p>وسایل خانه</p></div>
+<div class="product">🚗<p>وسایل نقلیه</p></div>
 </div>
 </div>
-<section id="market" class="panel hidden">
-<h2>بازار آنلاین</h2>
-<p>محصولات ثبت‌شده را ببینید یا کالای خود را معرفی کنید.</p>
-<input id="productName" class="field" placeholder="نام محصول">
-<input id="productPrice" class="field" placeholder="قیمت و واحد پول">
-<textarea id="productDesc" class="field" placeholder="توضیحات محصول"></textarea>
-<button class="action" onclick="addProduct()">ثبت محصول</button>
-<div id="productList"></div>
 </section>
-<section id="agri" class="panel hidden">
+
+<section id="agriculture" class="hidden">
+<div class="panel">
 <h2>زراعت و دامداری</h2>
-<p>خرید و فروش محصولات زراعتی و دامی</p>
-<div class="grid">
-<div class="product">🥛 شیر و لبنیات</div>
-<div class="product">🧀 پنیر و ماست</div>
-<div class="product">🧈 مسکه و روغن زرد</div>
-<div class="product">🐑 گوسفند و بز</div>
-<div class="product">🐄 گاو و مواشی</div>
-<div class="product">🐔 مرغ و تخم‌مرغ</div>
-<div class="product">🌾 محصولات زراعتی</div>
-<div class="product">🌱 خوراک دام و علوفه</div>
+<div class="products">
+<div class="product">🥛<p>شیر و لبنیات</p></div>
+<div class="product">🧀<p>پنیر و ماست</p></div>
+<div class="product">🐑<p>گوسفند و بز</p></div>
+<div class="product">🐄<p>گاو و مواشی</p></div>
+<div class="product">🐔<p>مرغ و تخم‌مرغ</p></div>
+<div class="product">🌾<p>علوفه و محصولات زراعتی</p></div>
+</div>
 </div>
 </section>
-<section id="social" class="panel hidden">
-<h2>شبکه اجتماعی</h2>
-<p>در این بخش کاربران در آینده می‌توانند نوشته‌ها، عکس‌ها و ویدیوهای خود را منتشر کنند و با دیگران ارتباط داشته باشند.</p>
+
+<section id="social" class="hidden">
+<div class="panel">
+<h2>شبکه اجتماعی MAZAR X</h2>
+<p>ارتباط و اشتراک‌گذاری با دیگران</p>
+</div>
 </section>
-<section id="transport" class="panel hidden">
-<h2>ترانسپورت</h2>
-<p>در این بخش خدمات تاکسی و حمل‌ونقل در نسخه‌های بعدی فعال خواهد شد.</p>
+
+<section id="transport" class="hidden">
+<div class="panel">
+<h2>حمل‌ونقل MAZAR X</h2>
+<p>خدمات رفت‌وآمد و جابه‌جایی</p>
+</div>
 </section>
+
+<section id="account" class="hidden">
+<div class="hero">
+<h2>حساب کاربری MAZAR X</h2>
+<p>یک حساب برای استفاده از خدمات مزار ایکس</p>
+</div>
+
+<div class="menu">
+<button onclick="accountPage('login')">ورود به حساب</button>
+<button onclick="accountPage('register')">ثبت‌نام جدید</button>
+<button onclick="accountPage('recovery')">بازیابی رمز</button>
+<button onclick="accountPage('profile')">پروفایل شخصی</button>
+<button onclick="accountPage('pin')">رمز امنیتی</button>
+</div>
+
+<div id="login" class="account-box">
+<h3>ورود به حساب کاربری</h3>
+<label>شماره تلفن یا ایمیل</label>
+<input type="text" placeholder="شماره تلفن یا ایمیل">
+<label>رمز عبور</label>
+<input type="password" placeholder="رمز عبور">
+<button class="primary" onclick="demo()">ورود</button>
+<p>ورود با حساب گوگل</p>
+<button onclick="demo()">ادامه با گوگل</button>
+</div>
+
+<div id="register" class="account-box hidden">
+<h3>ساخت حساب جدید</h3>
+<label>نام کامل</label>
+<input type="text" placeholder="نام و نام خانوادگی">
+<label>شماره تلفن</label>
+<input type="tel" placeholder="شماره تلفن">
+<label>ایمیل اختیاری</label>
+<input type="email" placeholder="ایمیل">
+<label>رمز عبور</label>
+<input type="password" placeholder="رمز عبور">
+<label>تکرار رمز عبور</label>
+<input type="password" placeholder="تکرار رمز عبور">
+<button class="primary" onclick="demo()">ثبت‌نام</button>
+</div>
+
+<div id="recovery" class="account-box hidden">
+<h3>بازیابی رمز عبور</h3>
+<label>شماره تلفن یا ایمیل</label>
+<input type="text" placeholder="شماره تلفن یا ایمیل">
+<button class="primary" onclick="demo()">درخواست کد بازیابی</button>
+<p class="small">ارسال پیامک در نسخه آزمایشی فعال نیست.</p>
+</div>
+
+<div id="profile" class="account-box hidden">
+<h3>پروفایل شخصی</h3>
+<p style="font-size:45px;text-align:center">👤</p>
+<label>نام کاربر</label>
+<input placeholder="نام شما">
+<label>کشور</label>
+<input placeholder="کشور محل زندگی">
+<label>شهر</label>
+<input placeholder="شهر شما">
+<label>زبان</label>
+<select><option>دری / فارسی</option><option>پشتو</option><option>English</option><option>Türkçe</option></select>
+<button class="primary" onclick="demo()">ذخیره تغییرات</button>
+</div>
+
+<div id="pin" class="account-box hidden">
+<h3>رمز امنیتی جداگانه</h3>
+<p>رمز امنیتی با رمز ورود حساب متفاوت است.</p>
+<label>رمز امنیتی جدید</label>
+<input type="password" inputmode="numeric" maxlength="6" placeholder="۴ تا ۶ رقم">
+<label>تکرار رمز امنیتی</label>
+<input type="password" inputmode="numeric" maxlength="6" placeholder="تکرار رمز">
+<button class="primary" onclick="demo()">ثبت رمز امنیتی</button>
+</div>
+
+<div class="notice">
+این صفحه فعلاً نمایشی است. برای فعال‌شدن ثبت‌نام، ورود، پیامک و ذخیره امن اطلاعات، باید سرور و پایگاه داده وصل شود. رمز واقعی خود را در این نسخه وارد نکنید.
+</div>
+</section>
+
 </main>
-<footer>
-<b>MAZAR X</b><br>
-از مزار شریف تا جهان؛ یک دنیای متصل.<br>
-نسخه نمایشی وب‌سایت
-</footer>
+<footer>MAZAR X © 2026</footer>
+
 <script>
-function showSection(id){
-document.querySelectorAll('main .panel').forEach(x=>x.classList.add('hidden'));
-document.getElementById(id).classList.remove('hidden');
-document.getElementById(id).scrollIntoView({behavior:'smooth'});
+function show(id,btn){
+document.querySelectorAll("main section").forEach(s=>s.classList.add("hidden"));
+document.getElementById(id).classList.remove("hidden");
+document.querySelectorAll("nav button").forEach(b=>b.classList.remove("active"));
+btn.classList.add("active");
 }
-function showHome(){
-document.querySelectorAll('main .panel').forEach(x=>x.classList.add('hidden'));
-window.scrollTo({top:0,behavior:'smooth'});
+function accountPage(id){
+["login","register","recovery","profile","pin"].forEach(p=>document.getElementById(p).classList.add("hidden"));
+document.getElementById(id).classList.remove("hidden");
 }
-function getProducts(){
-return JSON.parse(localStorage.getItem('mazarProducts')||'[]');
+function demo(){
+alert("این بخش فعلاً نمایشی است و بعد از اتصال سرور فعال می‌شود.");
 }
-function renderProducts(items){
-let list=document.getElementById('productList');
-list.innerHTML='';
-items.forEach(p=>{
-let div=document.createElement('div');
-div.className='product';
-let name=document.createElement('strong');
-name.textContent=p.name;
-let price=document.createElement('div');
-price.textContent='قیمت: '+p.price;
-let desc=document.createElement('div');
-desc.textContent=p.desc;
-div.append(name,price,desc);
-list.appendChild(div);
-});
-}
-function addProduct(){
-let name=document.getElementById('productName').value.trim();
-let price=document.getElementById('productPrice').value.trim();
-let desc=document.getElementById('productDesc').value.trim();
-if(!name||!price){alert('نام محصول و قیمت را وارد کنید');return;}
-let items=getProducts();
-items.unshift({name,price,desc});
-localStorage.setItem('mazarProducts',JSON.stringify(items));
-renderProducts(items);
-document.getElementById('productName').value='';
-document.getElementById('productPrice').value='';
-document.getElementById('productDesc').value='';
-alert('محصول در این دستگاه ثبت شد');
-}
-function searchProducts(){
-let q=document.getElementById('searchInput').value.trim().toLowerCase();
-showSection('market');
-let items=getProducts().filter(p=>(p.name+' '+p.desc).toLowerCase().includes(q));
-renderProducts(items);
-}
-renderProducts(getProducts());
 </script>
 </body>
 </html>
